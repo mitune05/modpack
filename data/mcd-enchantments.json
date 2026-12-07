@@ -1,0 +1,548 @@
+[
+  {
+    "en": "Bag of Souls",
+    "jp": "魂の袋",
+    "cat": "armor",
+    "effect": "エンチャントレベルに応じて獲得経験値が増加する。",
+    "mod": "MCDungeons Armors"
+  },
+  {
+    "en": "Burning",
+    "jp": "火傷",
+    "cat": "armor",
+    "effect": "棘の鎧の炎版。",
+    "mod": "MCDungeons Armors"
+  },
+  {
+    "en": "Chilling",
+    "jp": "冷気",
+    "cat": "armor",
+    "effect": "攻撃者を遅くし、採掘速度低下を与える。",
+    "mod": "MCDungeons Armors"
+  },
+  {
+    "en": "Cowardice",
+    "jp": "臆病",
+    "cat": "armor",
+    "effect": "体力が満タンのとき、攻撃力上昇を得る。",
+    "mod": "MCDungeons Armors"
+  },
+  {
+    "en": "Death Barter",
+    "jp": "デス バーター",
+    "cat": "armor",
+    "effect": "死亡時、エメラルドを支払って死を免れる。",
+    "mod": "MCDungeons Armors"
+  },
+  {
+    "en": "Deflect",
+    "jp": "偏向",
+    "cat": "armor",
+    "effect": "矢で撃たれたとき、そのダメージを半減して矢を弾き飛ばすことがある。",
+    "mod": "MCDungeons Armors"
+  },
+  {
+    "en": "Fire Focus",
+    "jp": "火炎フォーカス",
+    "cat": "armor",
+    "effect": "火炎攻撃、特に火属性のダメージを増加させる。",
+    "mod": "MCDungeons Armors"
+  },
+  {
+    "en": "Fire Trail",
+    "jp": "炎の道",
+    "cat": "armor",
+    "effect": "プレイヤーの後ろに炎の道が残る。",
+    "mod": "MCDungeons Armors"
+  },
+  {
+    "en": "Food Reserves",
+    "jp": "食糧貯蔵",
+    "cat": "armor",
+    "effect": "即時回復のポーションを飲むと食料を得る。",
+    "mod": "MCDungeons Armors"
+  },
+  {
+    "en": "Frenzied",
+    "jp": "激高",
+    "cat": "armor",
+    "effect": "体力が50%未満になると採掘速度上昇を得る。",
+    "mod": "MCDungeons Armors"
+  },
+  {
+    "en": "Heal Allies",
+    "jp": "味方回復",
+    "cat": "armor",
+    "effect": "ダメージを受けると、味方（村人、ペット、ゴーレム、ほかのプレイヤー）を回復する。",
+    "mod": "MCDungeons Armors"
+  },
+  {
+    "en": "Lucky Explorer",
+    "jp": "幸運な冒険者",
+    "cat": "armor",
+    "effect": "探検したブロックすべてでエメラルドをスポーンさせるチャンス。",
+    "mod": "MCDungeons Armors"
+  },
+  {
+    "en": "Poison Focus",
+    "jp": "毒フォーカス",
+    "cat": "armor",
+    "effect": "毒攻撃のダメージを増加させる。",
+    "mod": "MCDungeons Armors"
+  },
+  {
+    "en": "Potion Barrier",
+    "jp": "ポーション バリア",
+    "cat": "armor",
+    "effect": "即時回復のポーションを飲むと耐性を得る。",
+    "mod": "MCDungeons Armors"
+  },
+  {
+    "en": "Reckless",
+    "jp": "無謀",
+    "cat": "armor",
+    "effect": "体力が60%減少する代わりに、エンチャントレベルに応じた攻撃力上昇を得る。",
+    "mod": "MCDungeons Armors"
+  },
+  {
+    "en": "Recycler",
+    "jp": "リサイクル",
+    "cat": "armor",
+    "effect": "矢で撃たれたとき、その矢を受け止めて入手することがある。",
+    "mod": "MCDungeons Armors"
+  },
+  {
+    "en": "Snowball",
+    "jp": "雪玉",
+    "cat": "armor",
+    "effect": "2体以上の敵に攻撃されると、そのうち1体へ魔法の雪玉を投げてノックバックさせる。",
+    "mod": "MCDungeons Armors"
+  },
+  {
+    "en": "Surprise Gift",
+    "jp": "サプライズ ギフト",
+    "cat": "armor",
+    "effect": "即時回復のポーションを飲むと、候補の中から別のポーションを得る。",
+    "mod": "MCDungeons Armors"
+  },
+  {
+    "en": "Swiftfooted",
+    "jp": "俊足",
+    "cat": "armor",
+    "effect": "ジャンプすると数秒間、移動速度が上昇する。",
+    "mod": "MCDungeons Armors"
+  },
+  {
+    "en": "Beast Boss",
+    "jp": "ビーストボス",
+    "cat": "artifact",
+    "effect": "ペットが与えるダメージを増加させる。",
+    "mod": "MCDungeons Artifacts"
+  },
+  {
+    "en": "Beast Burst",
+    "jp": "ビーストバースト",
+    "cat": "artifact",
+    "effect": "回復のポーションを使うとペットのいる場所で爆発が起こり、エンチャントレベルに応じて周囲のモブへダメージを与える。",
+    "mod": "MCDungeons Artifacts"
+  },
+  {
+    "en": "Beast Surge",
+    "jp": "ビーストサージ",
+    "cat": "artifact",
+    "effect": "回復のポーションを使うと、10秒間ペットの攻撃速度と移動速度が上昇する。",
+    "mod": "MCDungeons Artifacts"
+  },
+  {
+    "en": "Cooldown",
+    "jp": "クールダウン",
+    "cat": "artifact",
+    "effect": "アーティファクトのクールダウンが短縮される。",
+    "mod": "MCDungeons Artifacts"
+  },
+  {
+    "en": "Accelerate",
+    "jp": "加速",
+    "cat": "weapon",
+    "effect": "連続で矢を放つたびに攻撃速度が上昇する。攻撃から3秒後にリセットされる。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Ambush",
+    "jp": "待ち伏せ",
+    "cat": "weapon",
+    "effect": "スニーク中または透明化中に追加ダメージを与える。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Anima Conduit",
+    "jp": "流れ込む魂",
+    "cat": "weapon",
+    "effect": "経験値オーブを拾うたびに少量の体力を回復する。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Bonus Shot",
+    "jp": "ボーナス ショット",
+    "cat": "weapon",
+    "effect": "別の標的へ追加の飛び道具を放つ。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Burst Bowstring",
+    "jp": "バースト ボウストリング",
+    "cat": "weapon",
+    "effect": "ジャンプ時に周囲のモブへ矢を放つ。レベルごとにジャンプ1回につき矢を1本消費し、飛び道具は矢の40%のダメージを与える。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Busy Bee",
+    "jp": "働きバチ",
+    "cat": "weapon",
+    "effect": "オフハンドにハチの針を持って敵を攻撃すると、味方として戦うハチを召喚する。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Chain Reaction",
+    "jp": "連鎖反応",
+    "cat": "weapon",
+    "effect": "矢が命中した標的から追加の飛び道具が放たれることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Chains",
+    "jp": "チェーン",
+    "cat": "weapon",
+    "effect": "モブを一か所へ引き寄せ、動きを遅くすることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Charge",
+    "jp": "チャージ",
+    "cat": "weapon",
+    "effect": "敵を攻撃すると移動速度上昇を得ることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Cobweb Shot",
+    "jp": "クモの巣ショット",
+    "cat": "weapon",
+    "effect": "矢が命中した敵やブロックをクモの巣で覆う。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Committed",
+    "jp": "追討ち",
+    "cat": "weapon",
+    "effect": "標的の体力に応じたダメージを与えることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Critical Hit",
+    "jp": "クリティカル ヒット",
+    "cat": "weapon",
+    "effect": "ジャンプしなくてもクリティカルヒットが発生することがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Dipping Poison",
+    "jp": "毒の力",
+    "cat": "weapon",
+    "effect": "回復のポーションを飲むと毒の矢を8本得る。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Dynamo",
+    "jp": "ダイナモ",
+    "cat": "weapon",
+    "effect": "ジャンプ後の次の攻撃ダメージが増加する。この効果は最大20回まで重複する。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Echo",
+    "jp": "エコー",
+    "cat": "weapon",
+    "effect": "半径3ブロックの範囲へ音波ダメージを与えることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Enigma Resonator",
+    "jp": "謎の共鳴",
+    "cat": "weapon",
+    "effect": "所持している経験値に応じたダメージを与える。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Exploding",
+    "jp": "爆発",
+    "cat": "weapon",
+    "effect": "標的が倒れたときに爆発し、周囲の敵へダメージを与えることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Freezing",
+    "jp": "凍結",
+    "cat": "weapon",
+    "effect": "標的の動きを遅くし、採掘速度低下を与えることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Fuse Shot",
+    "jp": "ヒューズ ショット",
+    "cat": "weapon",
+    "effect": "矢が命中時に爆発することがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Gravity",
+    "jp": "重力",
+    "cat": "weapon",
+    "effect": "標的を引き寄せて投げ飛ばすことがある。飛距離はレベルに応じて増える。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Growing",
+    "jp": "成長",
+    "cat": "weapon",
+    "effect": "標的から離れているほど追加ダメージを与える。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Guarding Strike",
+    "jp": "ガードストライク",
+    "cat": "weapon",
+    "effect": "モブを倒すと耐性を得る。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Illager's Bane",
+    "jp": "邪悪な村人の破滅",
+    "cat": "weapon",
+    "effect": "邪悪な村人へ追加ダメージを与える。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Jungle Poison",
+    "jp": "ジャングルの毒",
+    "cat": "weapon",
+    "effect": "標的へ毒を与えることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Leeching",
+    "jp": "吸血",
+    "cat": "weapon",
+    "effect": "標的を倒すと、その最大体力に応じて回復する。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Levitation Shot",
+    "jp": "浮遊射撃",
+    "cat": "weapon",
+    "effect": "シュルカーの弾のように浮遊を与える矢を放つ。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Multishot",
+    "jp": "マルチショット",
+    "cat": "weapon",
+    "effect": "複数の敵に攻撃されていると、同じ方向へ追加の矢を放つ。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Overcharge",
+    "jp": "オーバーチャージ",
+    "cat": "weapon",
+    "effect": "遠隔攻撃ボタンを押し続けると、弓を 2 倍、3 倍、4 倍とチャージし、与えるダメージが増加する。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Pain Cycle",
+    "jp": "痛みサイクル",
+    "cat": "weapon",
+    "effect": "攻撃すると体力を消費して痛みサイクルが1増加する。5まで溜まると、受けた痛みが次の攻撃に付加される。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Phantom's Mark",
+    "jp": "ファントムの印",
+    "cat": "weapon",
+    "effect": "エンチャントレベルに応じた時間、標的を発光させる。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Poison Cloud",
+    "jp": "毒の雲",
+    "cat": "weapon",
+    "effect": "標的の周囲に毒の雲を発生させることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Prospector",
+    "jp": "採掘者",
+    "cat": "weapon",
+    "effect": "標的を倒すとエメラルドが見つかることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Radiance",
+    "jp": "輝き",
+    "cat": "weapon",
+    "effect": "標的の周囲に回復の雲を発生させることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Radiance Shot",
+    "jp": "光の射手",
+    "cat": "weapon",
+    "effect": "矢が命中した標的の周囲に回復の雲を発生させることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Rampaging",
+    "jp": "凶暴化",
+    "cat": "weapon",
+    "effect": "敵を倒すと重複可能な採掘速度上昇を得ることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Refreshment",
+    "jp": "リフレッシュ",
+    "cat": "weapon",
+    "effect": "武器で敵を倒すと、空き瓶を回復のポーションとして補充する。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Refreshment Shot",
+    "jp": "リフレッシュ ショット",
+    "cat": "weapon",
+    "effect": "遠距離武器で敵を倒すと、空き瓶を回復のポーションとして補充する。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Replenish",
+    "jp": "補充",
+    "cat": "weapon",
+    "effect": "矢を放ったときに回収できることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Ricochet",
+    "jp": "跳弾",
+    "cat": "weapon",
+    "effect": "矢が標的から別の標的へ跳ね返る。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Rushdown",
+    "jp": "ラッシュダウン",
+    "cat": "weapon",
+    "effect": "敵を倒すと重複可能な移動速度上昇を得ることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Shadow Barb",
+    "jp": "影のとげ刺し",
+    "cat": "weapon",
+    "effect": "クロスボウを発射しても影化が解除されない。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Shadow Shot",
+    "jp": "影の射撃",
+    "cat": "weapon",
+    "effect": "敵を倒すと影化を得ることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Shared Pain",
+    "jp": "分かち合う苦しみ",
+    "cat": "weapon",
+    "effect": "モブへ最大体力を超えるダメージを与えた場合、余剰分を近くのモブへ与える。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Shockwave",
+    "jp": "衝撃波",
+    "cat": "weapon",
+    "effect": "半径3ブロックの範囲へ爆発ダメージを与えることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Smiting",
+    "jp": "強打",
+    "cat": "weapon",
+    "effect": "半径3ブロック以内のアンデッドへ範囲ダメージを与える。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Soul Devourer",
+    "jp": "魂喰らい",
+    "cat": "weapon",
+    "effect": "敵を倒したときに得る経験値を増加させる。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Soul Siphon",
+    "jp": "吸魂",
+    "cat": "weapon",
+    "effect": "敵を倒すと追加の経験値を得ることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Stunning",
+    "jp": "スタン",
+    "cat": "weapon",
+    "effect": "標的をほぼ動けなくし、吐き気を与えることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Swirling",
+    "jp": "旋風",
+    "cat": "weapon",
+    "effect": "使用者の周囲1.5ブロック以内にいる全エンティティを攻撃することがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Tempo Theft",
+    "jp": "テンポ セフト",
+    "cat": "weapon",
+    "effect": "標的の速度を奪い、相手を遅くして自分を速くする。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Thundering",
+    "jp": "雷",
+    "cat": "weapon",
+    "effect": "稲妻を召喚し、レベルに応じた範囲のエンティティへダメージを与えることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Void Strike",
+    "jp": "虚無の攻撃",
+    "cat": "weapon",
+    "effect": "エンチャントレベルに応じて乗算ダメージを与えることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Void Shot",
+    "jp": "虚無の矢",
+    "cat": "weapon",
+    "effect": "エンチャントレベルに応じて乗算ダメージを与えることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Weakening",
+    "jp": "弱体化",
+    "cat": "weapon",
+    "effect": "標的の周囲に弱体化の雲を発生させることがある。",
+    "mod": "MCDungeons Weapons"
+  },
+  {
+    "en": "Wild Rage",
+    "jp": "激怒",
+    "cat": "weapon",
+    "effect": "攻撃した敵を一定確率で怒り状態にする。怒り状態の敵は全員と敵対する。",
+    "mod": "MCDungeons Weapons"
+  }
+]
