@@ -1,0 +1,160 @@
+{
+  "paladins_oath:verdant_recluse": [
+    "jungle",
+    "bamboo_jungle",
+    "sparse_jungle"
+  ],
+  "terramity:cave_gnome": [
+    "@{type=forge:any}"
+  ],
+  "flying_stuff:artificial_aracnid": [
+    "flying_stuff:the_underground",
+    "flying_stuff:abyssal_city"
+  ],
+  "terramity:uvogre": [
+    "@{type=forge:any}"
+  ],
+  "soulsweapons:withered_demon": [
+    "#minecraft:is_nether"
+  ],
+  "paladins_oath:bloom": [
+    "flower_forest"
+  ],
+  "dungeons_and_combat:ghoul": [
+    "soul_sand_valley"
+  ],
+  "gtbcs_geomancy_plus:geo_grandmaster": [
+    "#minecraft:is_mountain"
+  ],
+  "legendary_monsters:skeletosaurus": [
+    "minecraft:soul_sand_valley"
+  ],
+  "flying_stuff:happy_slobert": [
+    "flying_stuff:floating_swamp"
+  ],
+  "terramity:echo_bug": [
+    "deep_dark",
+    "soul_sand_valley",
+    "warped_forest"
+  ],
+  "ars_nouveau:starbuncle": [
+    "#minecraft:is_overworld"
+  ],
+  "ars_nouveau:gift_starby": [
+    "#minecraft:is_overworld"
+  ],
+  "irons_spellbooks:necromancer": [
+    "#minecraft:is_overworld"
+  ],
+  "paladins_oath:babarker": [
+    "forest"
+  ],
+  "dungeons_and_combat:fractured_vex": [
+    "soul_sand_valley"
+  ],
+  "legendary_monsters:bomber": [
+    "minecraft:desert"
+  ],
+  "netherexp:apparition": [
+    "minecraft:soul_sand_valley",
+    "netherexp:black_ice_glaciers"
+  ],
+  "netherexp:vessel": [
+    "netherexp:black_ice_glaciers",
+    "minecraft:soul_sand_valley"
+  ],
+  "paladins_oath:bomber": [
+    "dark_forest"
+  ],
+  "traveloptics:aqua_grandmaster": [
+    "#minecraft:is_beach"
+  ],
+  "paladins_oath:mired": [
+    "swamp",
+    "mangrove_swamp"
+  ],
+  "dungeons_and_combat:hermit_witch": [
+    "swamp",
+    "dark_forest",
+    "forest",
+    "taiga",
+    "snowy_taiga"
+  ],
+  "flying_stuff:sky_bird": [
+    "flying_stuff:flying_islands"
+  ],
+  "legendary_monsters:chorusling": [
+    "minecraft:end_highlands",
+    "minecraft:end_midlands",
+    "minecraft:small_end_islands"
+  ],
+  "paladins_oath:snow_stride": [
+    "snowy_slopes",
+    "snowy_plains",
+    "snowy_taiga"
+  ],
+  "ars_nouveau:whirlisprig": [
+    "#minecraft:is_overworld"
+  ],
+  "dungeons_and_combat:remanent": [
+    "forest",
+    "taiga",
+    "dark_forest"
+  ],
+  "ars_nouveau:drygmy": [
+    "#minecraft:is_overworld"
+  ],
+  "terramity:blue_fairy": [
+    "@{type=forge:any}"
+  ],
+  "terramity:hellrok": [
+    "nether_wastes",
+    "crimson_forest"
+  ],
+  "dungeons_and_combat:ernos": [
+    "dark_forest",
+    "forest",
+    "taiga",
+    "snowy_taiga"
+  ],
+  "paladins_oath:berserker": [
+    "dark_forest"
+  ],
+  "soulsweapons:evil_forlorn": [
+    "#minecraft:is_nether"
+  ],
+  "faded_conquest_2:demon": [
+    "nether_wastes",
+    "crimson_forest"
+  ],
+  "terramity:megabite": [
+    "warped_forest"
+  ],
+  "paladins_oath:swampagator": [
+    "swamp",
+    "mangrove_swamp"
+  ],
+  "terramity:pink_fairy": [
+    "@{type=forge:any}"
+  ],
+  "terramity:duskrok": [
+    "desert",
+    "soul_sand_valley",
+    "badlands",
+    "eroded_badlands",
+    "wooded_badlands"
+  ],
+  "terramity:thunker": [
+    "nether_wastes",
+    "soul_sand_valley",
+    "basalt_deltas",
+    "crimson_forest",
+    "warped_forest"
+  ],
+  "terramity:green_fairy": [
+    "@{type=forge:any}"
+  ],
+  "soulsweapons:big_chungus": [
+    "#forge:is_overworld"
+  ]
+}
